@@ -1,0 +1,15 @@
+
+button{
+  width:92.5px;
+  height:80px;
+  font-size: 26px;
+  cursor: pointer;
+  border:none;
+  border-top:1px solid #666;
+  border-right:1px solid #666;
+ 
+}
+.operator{
+    background-color:orange;
+    border-right:none
+}
