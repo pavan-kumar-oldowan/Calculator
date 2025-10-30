@@ -1,4 +1,4 @@
-Calculator created by using React
+Calculator created by using React  developed by c.pavankumar
 
 # Getting Started with Create React App
 
